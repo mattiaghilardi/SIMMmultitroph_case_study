@@ -18,14 +18,27 @@ plot_rescaled_isospace <- function(sources,
               sd_d15N = sd(d15N, na.rm = TRUE),
               .groups = "drop")
   
+  # Mixing polygon
+  polygon <- data.frame(
+    d13C = c(summary_sources$mean_d13C - summary_sources$sd_d13C, # left
+             summary_sources$mean_d13C + summary_sources$sd_d13C, # right
+             summary_sources$mean_d13C, # bottom
+             summary_sources$mean_d13C), # top
+    d15N = c(summary_sources$mean_d15N, 
+             summary_sources$mean_d15N,  
+             summary_sources$mean_d15N - summary_sources$sd_d15N, 
+             summary_sources$mean_d15N + summary_sources$sd_d15N)
+  ) |> 
+    slice(chull(d13C, d15N))
+  
   # Plot
   p <- consumers |>
     bind_rows(.id = "TDF_source") |> 
     mutate(TDF_source = factor(TDF_source, levels = c("Post", "McCutchan"))) |> 
     ggplot() +
     # add mixing polygon
-    geom_polygon(data = summary_sources |>
-                   slice(chull(mean_d13C, mean_d15N)), aes(x = mean_d13C, y = mean_d15N),
+    geom_polygon(data = polygon, 
+                 aes(x = d13C, y = d15N),
                  alpha = 0.1) +
     # add fish
     geom_point(aes(x = d13C, y = d15N),
