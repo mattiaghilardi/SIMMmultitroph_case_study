@@ -55,7 +55,7 @@ trophic guilds for all species in
 - `trophic_guild`: fish trophic guild
 
 To find out how the trophic guilds were assigned, see the appendix to
-the paper (Appendix S5).
+the paper (Appendix S6).
 
 **Priors**
 [priors.csv](https://github.com/mattiaghilardi/SIMMmultitroph_case_study/tree/main/data/priors.csv):
@@ -67,6 +67,6 @@ percentages for each basal source:
 - `cyanobacteria`: percentage of cyanobacteria
 - `pom`: percentage of oceanic particulate organic matter
 
-The percentage of algae was equally divide beteen green-brown algae and
-red algae, and all percentages were rescaled so that their sum was equal
-to the number of sources (i.e., n = 4).
+The percentage of algae was equally divided between green-brown algae
+and red algae, and all percentages were rescaled so that their sum was
+equal to the number of sources (i.e., n = 4).
