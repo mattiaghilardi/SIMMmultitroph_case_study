@@ -355,3 +355,15 @@ graph LR
     #> [37] glue_1.7.0           tensorA_0.36.2.1     codetools_0.2-20    
     #> [40] abind_1.4-5          fansi_1.0.6          rmarkdown_2.26      
     #> [43] tools_4.4.2          pkgconfig_2.0.3      htmltools_0.5.8.1
+
+## License
+
+Unless otherwise stated the source code and scripts in this project are
+licensed under the [GNU General Public License Version
+3](https://github.com/mattiaghilardi/SIMMmultitroph_case_study/tree/main/LICENSE.md).
+See also
+[NOTICE.md](https://github.com/mattiaghilardi/SIMMmultitroph_case_study/tree/main/NOTICE.md).
+
+Data are licensed under the [Creative Commons Attribution 4.0
+International (CC BY
+4.0)](https://github.com/mattiaghilardi/SIMMmultitroph_case_study/tree/main/data/LICENSE.md).
